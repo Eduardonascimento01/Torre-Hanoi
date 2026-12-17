@@ -1,4 +1,4 @@
-const CACHE_NAME = 'torre-hanoi-v8';
+const CACHE_NAME = 'torre-hanoi-v9';
 const urlsToCache = [
     './',
     './index.html',
